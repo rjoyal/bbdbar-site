@@ -26,11 +26,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "Blue Bird Mobile Dessert Bar",
       locale: "en_US",
       type: "article",
+      ...(post.image && {
+        images: [{ url: `https://bbdbar.com${post.image}`, alt: post.imageAlt ?? "" }],
+      }),
     },
     twitter: {
       card: "summary_large_image",
       title: `${post.title} | Blue Bird Mobile Dessert Bar`,
       description: post.excerpt,
+      ...(post.image && { images: [`https://bbdbar.com${post.image}`] }),
     },
   };
 }
