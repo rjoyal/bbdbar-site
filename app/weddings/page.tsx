@@ -48,7 +48,7 @@ export default function WeddingsPage() {
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[400px] flex items-end overflow-hidden">
         <Image
-          src="/photos/weddings/07_20_24 Molly and Declans Wedding Teasers-89 - hero.jpeg"
+          src="/photos/weddings/07-20-24-molly-and-declans-wedding-teasers-89-hero.jpeg"
           alt="Blue Bird at a wedding"
           fill
           sizes="100vw"
@@ -162,12 +162,12 @@ export default function WeddingsPage() {
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
           {[
-            "/photos/weddings/07_20_24 Molly and Declans Wedding Teasers-89 - hero.jpeg",
-            "/photos/camper/_K5A8603_hero.jpeg",
-            "/photos/camper/Bluebird - 20 of 126 - hero.jpg",
-            "/photos/desserts/Bluebird - 18 of 126_hero.jpg",
-            "/photos/coffee-and-tea/_K5A8582_hero.jpeg",
-            "/photos/desserts/IMG_6489_hero.jpeg",
+            "/photos/weddings/07-20-24-molly-and-declans-wedding-teasers-89-hero.jpeg",
+            "/photos/camper/k5a8603-hero.jpeg",
+            "/photos/camper/bluebird-20-of-126-hero.jpg",
+            "/photos/desserts/bluebird-18-of-126-hero.jpg",
+            "/photos/coffee-and-tea/k5a8582-hero.jpeg",
+            "/photos/desserts/img-6489-hero.jpeg",
           ].map((src, i) => (
             <div key={i} className="relative aspect-square rounded-xl overflow-hidden">
               <Image src={src} alt="Blue Bird wedding event" fill sizes="(max-width: 768px) 50vw, 33vw" className="object-cover hover:scale-105 transition-transform duration-300" />

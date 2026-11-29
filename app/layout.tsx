@@ -50,7 +50,7 @@ const localBusinessSchema = {
   "@type": "CateringService",
   name: "Blue Bird Mobile Dessert Bar",
   url: "https://bbdbar.com",
-  logo: "https://bbdbar.com/logos/bluebird-logo.png",
+  logo: "https://bbdbar.com/logos/BlueBird_Circle.png",
   description:
     "Blue Bird is a mobile coffee cart and espresso bar serving handcrafted drinks and custom desserts at weddings, corporate events, and private parties across Boston and eastern Massachusetts.",
   address: {

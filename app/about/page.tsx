@@ -50,7 +50,7 @@ export default function AboutPage() {
       <section className="py-16 px-4 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
         <div className="relative h-80 md:h-96 rounded-2xl overflow-hidden">
           <Image
-            src="/photos/shauna/Shauna break - hero.jpeg"
+            src="/photos/shauna/shauna-break-hero.jpeg"
             alt="Shauna at the Blue Bird camper"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -112,7 +112,7 @@ export default function AboutPage() {
         </div>
         <div className="relative h-80 md:h-96 rounded-2xl overflow-hidden">
           <Image
-            src="/photos/camper/_K5A8603_hero.jpeg"
+            src="/photos/camper/k5a8603-hero.jpeg"
             alt="The Blue Bird Happier Camper"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

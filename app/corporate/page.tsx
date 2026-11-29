@@ -30,7 +30,7 @@ export default function CorporatePage() {
       {/* Hero */}
       <section className="relative h-[60vh] min-h-[400px] flex items-end overflow-hidden">
         <Image
-          src="/photos/corporate/_DSF7621-1.jpeg"
+          src="/photos/corporate/dsf7621-1.jpeg"
           alt="Blue Bird at a corporate event"
           fill
           sizes="100vw"
@@ -90,12 +90,12 @@ export default function CorporatePage() {
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
           {[
-            "/photos/corporate/_DSF7621-1.jpeg",
+            "/photos/corporate/dsf7621-1.jpeg",
             "/photos/corporate/17856797772527016.jpg",
             "/photos/corporate/17904364425266599.jpg",
             "/photos/corporate/18044645396382806.jpg",
             "/photos/corporate/18045967577380846.jpg",
-            "/photos/camper/_K5A8603_hero.jpeg",
+            "/photos/camper/k5a8603-hero.jpeg",
           ].map((src, i) => (
             <div key={i} className="relative aspect-square rounded-xl overflow-hidden">
               <Image src={src} alt="Blue Bird corporate event" fill sizes="(max-width: 768px) 50vw, 33vw" className="object-cover hover:scale-105 transition-transform duration-300" />

@@ -29,7 +29,7 @@ const packages = [
     name: "The Camper",
     tag: "Retro Camper Bar",
     price: "Starting at $650",
-    image: "/photos/camper/_K5A8603_hero.jpeg",
+    image: "/photos/camper/k5a8603-hero.jpeg",
     description:
       "Our signature Happier Camper HC1 trailer — a charming, photo-worthy centerpiece for your event. Includes lounge furniture setup alongside the camper.",
     includes: [
@@ -44,7 +44,7 @@ const packages = [
     name: "The Perch",
     tag: "Mobile Coffee Cart",
     price: "Starting at $550",
-    image: "/photos/cart/_K5A8885_hero.jpg",
+    image: "/photos/cart/k5a8885-hero.jpg",
     description:
       "A compact, elegant coffee cart — perfect for indoor venues or tighter spaces. All the same handcrafted espresso quality in a smaller footprint.",
     includes: [

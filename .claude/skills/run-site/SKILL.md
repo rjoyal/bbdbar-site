@@ -3,7 +3,7 @@ name: run-site
 description: Build, run, and drive the bbdbar.com Next.js site. Use when asked to start the dev server, take a screenshot of a page, check that content changes rendered, or interact with the site's UI.
 ---
 
-This is a statically-exported Next.js (App Router) marketing site — no
+This is a Next.js (App Router) marketing site deployed on Vercel — no
 backend, content is hardcoded in page files. Drive it by starting the
 dev server, then automating a headless Chromium against it via the
 Playwright REPL at `.claude/skills/run-site/driver.mjs`.
@@ -23,7 +23,7 @@ npx playwright install chromium   # one-time, if not already cached
 ## Build
 
 No separate build step needed to run the driver — it targets `next dev`.
-(`npm run build` exists for production/static export but isn't required
+(`npm run build` exists for production builds but isn't required
 for local verification.)
 
 ## Run (agent path)

@@ -28,22 +28,22 @@ const categories = [
   {
     label: "The Camper",
     photos: [
-      "/photos/camper/_K5A8603_hero.jpeg",
-      "/photos/camper/Bluebird - 20 of 126 - hero.jpg",
-      "/photos/camper/Bluebird - 1 of 126.JPG",
-      "/photos/camper/Bluebird - 4 of 126.JPG",
-      "/photos/camper/Bluebird - 52 of 126.jpeg",
-      "/photos/camper/Bluebird - 71 of 126.jpeg",
-      "/photos/camper/Bluebird - 76 of 126.jpeg",
-      "/photos/camper/Bluebird - 87 of 126.jpeg",
+      "/photos/camper/k5a8603-hero.jpeg",
+      "/photos/camper/bluebird-20-of-126-hero.jpg",
+      "/photos/camper/bluebird-1-of-126.jpg",
+      "/photos/camper/bluebird-4-of-126.jpg",
+      "/photos/camper/bluebird-52-of-126.jpeg",
+      "/photos/camper/bluebird-71-of-126.jpeg",
+      "/photos/camper/bluebird-76-of-126.jpeg",
+      "/photos/camper/bluebird-87-of-126.jpeg",
       "/photos/camper/the-cafe-1.jpeg",
     ],
   },
   {
     label: "Weddings",
     photos: [
-      "/photos/weddings/07_20_24 Molly and Declans Wedding Teasers-89 - hero.jpeg",
-      "/photos/camper/_K5A8603_hero.jpeg",
+      "/photos/weddings/07-20-24-molly-and-declans-wedding-teasers-89-hero.jpeg",
+      "/photos/camper/k5a8603-hero.jpeg",
       "/photos/weddings/17877162270309294.jpg",
       "/photos/weddings/18029329718510070.jpg",
       "/photos/weddings/18059060387653731.jpg",
@@ -53,25 +53,25 @@ const categories = [
   {
     label: "Desserts",
     photos: [
-      "/photos/desserts/Bluebird - 18 of 126_hero.jpg",
-      "/photos/desserts/Bluebird - 9 of 126_hero.jpeg",
-      "/photos/desserts/IMG_6489_hero.jpeg",
-      "/photos/desserts/Bluebird - 116 of 126_hero.JPG",
+      "/photos/desserts/bluebird-18-of-126-hero.jpg",
+      "/photos/desserts/bluebird-9-of-126-hero.jpeg",
+      "/photos/desserts/img-6489-hero.jpeg",
+      "/photos/desserts/bluebird-116-of-126-hero.jpg",
     ],
   },
   {
     label: "Espresso & Drinks",
     photos: [
-      "/photos/coffee-and-tea/_K5A8582_hero.jpeg",
+      "/photos/coffee-and-tea/k5a8582-hero.jpeg",
       "/photos/coffee-and-tea/17853270423551403.jpg",
       "/photos/coffee-and-tea/17909879004113720.jpg",
-      "/photos/coffee-and-tea/Bluebird - 37 of 126.jpeg",
+      "/photos/coffee-and-tea/bluebird-37-of-126.jpeg",
     ],
   },
   {
     label: "Corporate Events",
     photos: [
-      "/photos/corporate/_DSF7621-1.jpeg",
+      "/photos/corporate/dsf7621-1.jpeg",
       "/photos/corporate/17856797772527016.jpg",
       "/photos/corporate/17904364425266599.jpg",
       "/photos/corporate/18044645396382806.jpg",
@@ -82,11 +82,11 @@ const categories = [
   {
     label: "The Cart",
     photos: [
-      "/photos/cart/_K5A8885_hero.jpg",
+      "/photos/cart/k5a8885-hero.jpg",
       "/photos/cart/18068183330090976.jpg",
       "/photos/cart/18075338332796980.jpg",
-      "/photos/cart/Bluebird - 21 of 126.jpg",
-      "/photos/cart/Bluebird - 88 of 126.jpeg",
+      "/photos/cart/bluebird-21-of-126.jpg",
+      "/photos/cart/bluebird-88-of-126.jpeg",
     ],
   },
 ];

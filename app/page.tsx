@@ -87,7 +87,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative h-[85vh] min-h-[520px] flex items-center justify-center overflow-hidden">
         <Image
-          src="/photos/weddings/07_20_24 Molly and Declans Wedding Teasers-89 - hero.jpeg"
+          src="/photos/weddings/07-20-24-molly-and-declans-wedding-teasers-89-hero.jpeg"
           alt="Blue Bird camper at a wedding"
           fill
           sizes="100vw"
@@ -173,7 +173,7 @@ export default function Home() {
       <section className="grid md:grid-cols-2 gap-0">
         <div className="relative h-80 md:h-96">
           <Image
-            src="/photos/camper/_K5A8603_hero.jpeg"
+            src="/photos/camper/k5a8603-hero.jpeg"
             alt="Blue Bird retro camper bar setup"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -190,7 +190,7 @@ export default function Home() {
         </div>
         <div className="relative h-80 md:h-96">
           <Image
-            src="/photos/desserts/Bluebird - 18 of 126_hero.jpg"
+            src="/photos/desserts/bluebird-18-of-126-hero.jpg"
             alt="Custom handmade desserts"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -223,7 +223,7 @@ export default function Home() {
             className="group relative rounded-2xl overflow-hidden h-64"
           >
             <Image
-              src="/photos/camper/Bluebird - 20 of 126 - hero.jpg"
+              src="/photos/camper/bluebird-20-of-126-hero.jpg"
               alt="Wedding espresso and dessert bar"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -240,7 +240,7 @@ export default function Home() {
             className="group relative rounded-2xl overflow-hidden h-64"
           >
             <Image
-              src="/photos/corporate/_DSF7621-1.jpeg"
+              src="/photos/corporate/dsf7621-1.jpeg"
               alt="Corporate event catering"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
