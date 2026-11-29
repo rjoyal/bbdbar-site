@@ -27,7 +27,7 @@ It's an instant conversation starter and gives guests something interactive to e
 
 One of the most popular moments to open the dessert bar is right after dinner — when guests are ready for something sweet *and* a little boost of energy.
 
-![A curated dessert table with cupcakes, pretzels, and a wedding cake beside the Blue Bird camper at an evening outdoor event](/photos/blog/how-to-incorporate-a-dessert-bar-into-your-wedding-reception-timeline/dessert-table-evening.jpeg)
+![An outdoor dessert table with a dahlia-topped wedding cake ready for cutting, frosted cupcakes, cookies, and pastries in front of a vintage red tractor](/photos/blog/how-to-incorporate-a-dessert-bar-into-your-wedding-reception-timeline/dessert-table-with-cutting-cake.jpeg)
 
 Affogatos are a standout here: rich espresso poured over creamy ice cream, creating the perfect balance of dessert and pick-me-up. Pair that with a curated pastry display, and suddenly your dessert course becomes an experience.
 
