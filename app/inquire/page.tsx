@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import HoneybookForm from "@/components/HoneybookForm";
+import EventsageForm from "@/components/EventsageForm";
 
 export const metadata: Metadata = {
   title: "Request a Quote | Blue Bird Mobile Dessert Bar",
@@ -39,7 +39,7 @@ export default function InquirePage() {
 
       {/* Form embed */}
       <section className="py-16 px-4 max-w-4xl mx-auto">
-        <HoneybookForm />
+        <EventsageForm />
       </section>
 
       {/* What to expect */}
