@@ -16,7 +16,7 @@ A little white miso takes classic peanut brittle somewhere new — deeper, toast
 - 6 tbsp unsalted butter
 - ½ tsp baking soda
 - 1½ cups roasted unsalted peanuts
-- ⅓ tsp salt
+- ¼ tsp salt
 - ½ cup water
 
 ## Instructions
