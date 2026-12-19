@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "CateringService",
+  "@type": ["LocalBusiness", "CateringService"],
   name: "Blue Bird Mobile Dessert Bar",
   url: "https://bbdbar.com",
   logo: "https://bbdbar.com/logos/BlueBird_Circle.png",
