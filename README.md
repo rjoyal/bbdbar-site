@@ -9,7 +9,7 @@ parties across Boston and eastern Massachusetts.
 - Next.js (App Router), React, TypeScript
 - Tailwind CSS v4 with `@tailwindcss/typography`
 - Deployed on Vercel, with Vercel Analytics
-- Booking inquiries through an embedded HoneyBook form (`components/HoneybookForm.tsx`)
+- Booking inquiries through an embedded EventSage form (`components/EventSageForm.tsx`)
 
 ## Development
 
@@ -28,7 +28,7 @@ npm run lint
 | `app/sitemap.ts`, `app/robots.ts` | Generated `sitemap.xml` and `robots.txt`. Add new top-level pages to the sitemap. |
 | `content/blog/*.md` | Blog posts and recipes. Front matter: `title`, `date` (YYYY-MM-DD), `excerpt`. |
 | `lib/blog.ts` | Reads and renders the Markdown posts. |
-| `components/` | Nav, Footer, HoneyBook form. |
+| `components/` | Nav, Footer, EventSage inquiry form. |
 | `public/photos/<category>/` | Site photos. Blog images go in `public/photos/blog/<post-slug>/`. |
 | `public/logos/` | Logo variants (`_HR` = high resolution, `_WHITE` = for dark backgrounds). |
 | `vercel.json` | Redirects from the old site and domain. |
