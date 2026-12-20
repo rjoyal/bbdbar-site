@@ -25,6 +25,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm text-gray-300">
             {[
               ["Weddings", "/weddings"],
+              ["Boston Wedding Coffee Bar", "/boston-wedding-coffee-bar"],
               ["Corporate Events", "/corporate"],
               ["Services & Packages", "/services"],
               ["Gallery", "/gallery"],

@@ -69,9 +69,12 @@ export default function WeddingsPage() {
         <p className="text-lg text-[#494a52] leading-relaxed mb-6">
           Blue Bird Mobile Dessert Bar is a 2× Best of Zola winner and has served over 100 weddings across New England. We bring a handcrafted espresso bar and custom pastry table — along with our charming Happier Camper — directly to your venue.
         </p>
-        <p className="text-gray-500 leading-relaxed">
+        <p className="text-gray-500 leading-relaxed mb-4">
           Every detail is tailored around your vision: your flavor preferences, dietary needs, wedding theme, and signature drink. Guests consistently call us the highlight of the reception.
         </p>
+        <Link href="/boston-wedding-coffee-bar" className="text-[#4178ac] font-semibold hover:underline text-sm">
+          Planning a Boston or New England wedding? Prices, service area and common questions →
+        </Link>
       </section>
 
       {/* What's included / add-ons */}
@@ -82,7 +85,7 @@ export default function WeddingsPage() {
             <h2 className="text-2xl md:text-3xl font-bold text-[#494a52] mb-1 text-center">
               Every package includes
             </h2>
-            <p className="text-gray-400 text-sm text-center mb-6">Camper packages from $650 · Cart packages from $550</p>
+            <p className="text-gray-400 text-sm text-center mb-6">The Camper from $650 · The Perch cart from $550 · Lil Perch from $425</p>
             <div className="grid md:grid-cols-2 gap-4">
               {[
                 {
