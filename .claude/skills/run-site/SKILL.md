@@ -102,12 +102,13 @@ npm run lint
 - **No `xvfb` needed.** This runs on macOS (and works fine on Linux
   too) with plain headless Chromium — there's no Electron/native
   window to fake a display for.
-- **`/inquire`'s Honeybook widget renders blank right after `nav`.**
-  The third-party widget script hasn't finished loading by the time
-  `page.goto`'s `load` event fires — the embed area is just empty
-  space in an immediate screenshot. Not a site bug; `wait` for a
-  selector inside the widget (or add a short delay) before judging
-  that section.
+- **`/inquire`'s EventSage form is a cross-origin iframe**
+  (`app.eventsage.io`). It starts at a 700px min-height and resizes
+  itself once the form posts its height, so an immediate screenshot
+  may show the wrong height or an empty frame. Add a short delay
+  before judging that section. If the iframe stays blank, check
+  whether the network allows `app.eventsage.io`: a blocked host
+  is not a site bug.
 
 ## Troubleshooting
 

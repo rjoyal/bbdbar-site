@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import HoneybookForm from "@/components/HoneybookForm";
+import EventSageForm from "@/components/EventSageForm";
 
 export const metadata: Metadata = {
   title: "Request a Quote | Blue Bird Mobile Dessert Bar",
@@ -27,7 +27,7 @@ export default function InquirePage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-[#f7f9fd] py-16 px-4 text-center">
+      <section className="bg-[#f7f9fd] pt-16 pb-10 px-4 text-center">
         <p className="text-sm font-semibold uppercase tracking-widest text-[#4178ac] mb-2">Get a Quote</p>
         <h1 className="text-4xl md:text-5xl font-bold text-[#494a52] mb-4">
           Let&apos;s make your event unforgettable
@@ -38,8 +38,8 @@ export default function InquirePage() {
       </section>
 
       {/* Form embed */}
-      <section className="py-16 px-4 max-w-4xl mx-auto">
-        <HoneybookForm />
+      <section className="pb-16 px-4 max-w-4xl mx-auto">
+        <EventSageForm />
       </section>
 
       {/* What to expect */}
